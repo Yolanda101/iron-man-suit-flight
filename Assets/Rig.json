@@ -1,0 +1,1199 @@
+{
+  "attribution": {
+    "title": "Soldier fully rigged character",
+    "creator": "Bad boy for life / AnnonymousCreator",
+    "source": "https://sketchfab.com/3d-models/soldier-fully-rigged-character-d5ee1b51099741d2b5e4010f4f781263",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Retargeted in metres for the standing suit pose, with waist, joint driver and finger pivot adjustments. Skeleton metadata only."
+  },
+  "bones": [
+    {
+      "name": "",
+      "parent": -1,
+      "driver": 0,
+      "pivot": [
+        0.01613975316286087,
+        -0.0388794019818306,
+        -0.13811425864696503
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "Hips",
+      "parent": 0,
+      "driver": 0,
+      "pivot": [
+        0.0,
+        0.9399999976158142,
+        0.0
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "Spine",
+      "parent": 1,
+      "driver": 1,
+      "pivot": [
+        0.0,
+        1.1100000143051147,
+        1.862645149230957e-09
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "Spine1",
+      "parent": 2,
+      "driver": 1,
+      "pivot": [
+        0.0,
+        1.2156189680099487,
+        1.862645149230957e-09
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "Spine2",
+      "parent": 3,
+      "driver": 2,
+      "pivot": [
+        0.0,
+        1.3600000143051147,
+        0.0
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "Neck",
+      "parent": 4,
+      "driver": 3,
+      "pivot": [
+        0.0,
+        1.5,
+        1.862645149230957e-08
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "Head",
+      "parent": 5,
+      "driver": 4,
+      "pivot": [
+        0.0,
+        1.5120890140533447,
+        0.0
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "HeadTop_End",
+      "parent": 6,
+      "driver": 4,
+      "pivot": [
+        0.01613975316286087,
+        0.011179625056684017,
+        -0.005963733419775963
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftShoulder",
+      "parent": 4,
+      "driver": 2,
+      "pivot": [
+        0.05734129250049591,
+        1.47626531124115,
+        -0.002388894557952881
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftArm",
+      "parent": 8,
+      "driver": 8,
+      "pivot": [
+        0.20499995350837708,
+        1.3799999952316284,
+        0.0
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftForeArm",
+      "parent": 9,
+      "driver": 9,
+      "pivot": [
+        0.2549999952316284,
+        1.1050000190734863,
+        1.862645149230957e-09
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftHand",
+      "parent": 10,
+      "driver": 10,
+      "pivot": [
+        0.27500006556510925,
+        0.8650000691413879,
+        0.0
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftHandThumb1",
+      "parent": 11,
+      "driver": 10,
+      "pivot": [
+        0.25858572125434875,
+        0.8150721192359924,
+        0.030376236885786057
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 1,
+      "thumb": true,
+      "trigger": false
+    },
+    {
+      "name": "LeftHandThumb2",
+      "parent": 12,
+      "driver": 10,
+      "pivot": [
+        0.24545447528362274,
+        0.7751297950744629,
+        0.054677240550518036
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 2,
+      "thumb": true,
+      "trigger": false
+    },
+    {
+      "name": "LeftHandThumb3",
+      "parent": 13,
+      "driver": 10,
+      "pivot": [
+        0.22973325848579407,
+        0.7436140179634094,
+        0.07288892567157745
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 3,
+      "thumb": true,
+      "trigger": false
+    },
+    {
+      "name": "LeftHandThumb4",
+      "parent": 14,
+      "driver": 10,
+      "pivot": [
+        -1.1205915212631226,
+        1.4176955223083496,
+        -0.1442071795463562
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": true,
+      "trigger": false
+    },
+    {
+      "name": "LeftHandIndex1",
+      "parent": 11,
+      "driver": 10,
+      "pivot": [
+        0.2722289562225342,
+        0.7305920720100403,
+        0.03504275903105736
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 1,
+      "thumb": false,
+      "trigger": true
+    },
+    {
+      "name": "LeftHandIndex2",
+      "parent": 16,
+      "driver": 10,
+      "pivot": [
+        0.26919329166412354,
+        0.6981393098831177,
+        0.035609353333711624
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 2,
+      "thumb": false,
+      "trigger": true
+    },
+    {
+      "name": "LeftHandIndex3",
+      "parent": 17,
+      "driver": 10,
+      "pivot": [
+        0.26444658637046814,
+        0.6670559048652649,
+        0.03601468726992607
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 3,
+      "thumb": false,
+      "trigger": true
+    },
+    {
+      "name": "LeftHandIndex4",
+      "parent": 18,
+      "driver": 10,
+      "pivot": [
+        -1.1205918788909912,
+        1.41769540309906,
+        -0.14420711994171143
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": true
+    },
+    {
+      "name": "LeftHandMiddle1",
+      "parent": 11,
+      "driver": 10,
+      "pivot": [
+        0.27500006556510925,
+        0.7188620567321777,
+        0.011691039428114891
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 1,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftHandMiddle2",
+      "parent": 20,
+      "driver": 10,
+      "pivot": [
+        0.27284497022628784,
+        0.6862910389900208,
+        0.013290215283632278
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 2,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftHandMiddle3",
+      "parent": 21,
+      "driver": 10,
+      "pivot": [
+        0.2690126597881317,
+        0.6557830572128296,
+        0.014674710109829903
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 3,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftHandMiddle4",
+      "parent": 22,
+      "driver": 10,
+      "pivot": [
+        -1.120591640472412,
+        1.4176952838897705,
+        -0.1442071497440338
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftHandRing1",
+      "parent": 11,
+      "driver": 10,
+      "pivot": [
+        0.27321857213974,
+        0.7148467302322388,
+        -0.007493559271097183
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 1,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftHandRing2",
+      "parent": 24,
+      "driver": 10,
+      "pivot": [
+        0.2723933160305023,
+        0.6859950423240662,
+        -0.007900398224592209
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 2,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftHandRing3",
+      "parent": 25,
+      "driver": 10,
+      "pivot": [
+        0.27104946970939636,
+        0.6583114862442017,
+        -0.008326634764671326
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 3,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftHandRing4",
+      "parent": 26,
+      "driver": 10,
+      "pivot": [
+        -1.120591640472412,
+        1.4176956415176392,
+        -0.1442071795463562
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftHandPinky1",
+      "parent": 11,
+      "driver": 10,
+      "pivot": [
+        0.2731729745864868,
+        0.7274904251098633,
+        -0.030940277501940727
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 1,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftHandPinky2",
+      "parent": 28,
+      "driver": 10,
+      "pivot": [
+        0.2700716257095337,
+        0.6978537440299988,
+        -0.028601741418242455
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 2,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftHandPinky3",
+      "parent": 29,
+      "driver": 10,
+      "pivot": [
+        0.26914143562316895,
+        0.6734650731086731,
+        -0.026579903438687325
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 3,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftHandPinky4",
+      "parent": 30,
+      "driver": 10,
+      "pivot": [
+        -1.1205918788909912,
+        1.4176952838897705,
+        -0.1442071944475174
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightShoulder",
+      "parent": 4,
+      "driver": 2,
+      "pivot": [
+        -0.05734124779701233,
+        1.4762158393859863,
+        -0.0019461140036582947
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightArm",
+      "parent": 32,
+      "driver": 5,
+      "pivot": [
+        -0.20499999821186066,
+        1.3799999952316284,
+        0.0
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightForeArm",
+      "parent": 33,
+      "driver": 6,
+      "pivot": [
+        -0.25499993562698364,
+        1.1050000190734863,
+        1.862645149230957e-09
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightHand",
+      "parent": 34,
+      "driver": 7,
+      "pivot": [
+        -0.27500003576278687,
+        0.8650000095367432,
+        1.862645149230957e-09
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightHandThumb1",
+      "parent": 35,
+      "driver": 7,
+      "pivot": [
+        -0.2580552399158478,
+        0.8138673305511475,
+        0.02996748499572277
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 1,
+      "thumb": true,
+      "trigger": false
+    },
+    {
+      "name": "RightHandThumb2",
+      "parent": 36,
+      "driver": 7,
+      "pivot": [
+        -0.24449919164180756,
+        0.7729611992835999,
+        0.05394141376018524
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 2,
+      "thumb": true,
+      "trigger": false
+    },
+    {
+      "name": "RightHandThumb3",
+      "parent": 37,
+      "driver": 7,
+      "pivot": [
+        -0.23065215349197388,
+        0.7395772337913513,
+        0.0712360218167305
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 3,
+      "thumb": true,
+      "trigger": false
+    },
+    {
+      "name": "RightHandThumb4",
+      "parent": 38,
+      "driver": 7,
+      "pivot": [
+        1.1620187759399414,
+        1.3473434448242188,
+        -0.13777220249176025
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 0,
+      "thumb": true,
+      "trigger": false
+    },
+    {
+      "name": "RightHandIndex1",
+      "parent": 35,
+      "driver": 7,
+      "pivot": [
+        -0.27412745356559753,
+        0.7252197265625,
+        0.03503228351473808
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 1,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightHandIndex2",
+      "parent": 40,
+      "driver": 7,
+      "pivot": [
+        -0.2725357413291931,
+        0.6926300525665283,
+        0.03491481393575668
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 2,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightHandIndex3",
+      "parent": 41,
+      "driver": 7,
+      "pivot": [
+        -0.26961037516593933,
+        0.6630064845085144,
+        0.034729450941085815
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 3,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightHandIndex4",
+      "parent": 42,
+      "driver": 7,
+      "pivot": [
+        1.1620190143585205,
+        1.3473435640335083,
+        -0.13777223229408264
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightHandMiddle1",
+      "parent": 35,
+      "driver": 7,
+      "pivot": [
+        -0.2749999463558197,
+        0.7270733118057251,
+        0.011034136638045311
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 1,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightHandMiddle2",
+      "parent": 44,
+      "driver": 7,
+      "pivot": [
+        -0.2777688801288605,
+        0.692234456539154,
+        0.012550268322229385
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 2,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightHandMiddle3",
+      "parent": 45,
+      "driver": 7,
+      "pivot": [
+        -0.2762189209461212,
+        0.6580794453620911,
+        0.01383940503001213
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 3,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightHandMiddle4",
+      "parent": 46,
+      "driver": 7,
+      "pivot": [
+        1.1620185375213623,
+        1.3473433256149292,
+        -0.13777215778827667
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightHandRing1",
+      "parent": 35,
+      "driver": 7,
+      "pivot": [
+        -0.27784624695777893,
+        0.7237046360969543,
+        -0.00846284069120884
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 1,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightHandRing2",
+      "parent": 48,
+      "driver": 7,
+      "pivot": [
+        -0.27601346373558044,
+        0.690834105014801,
+        -0.009491188451647758
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 2,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightHandRing3",
+      "parent": 49,
+      "driver": 7,
+      "pivot": [
+        -0.27718740701675415,
+        0.6607896089553833,
+        -0.01027570478618145
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 3,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightHandRing4",
+      "parent": 50,
+      "driver": 7,
+      "pivot": [
+        1.1620187759399414,
+        1.3473434448242188,
+        -0.13777212798595428
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightHandPinky1",
+      "parent": 35,
+      "driver": 7,
+      "pivot": [
+        -0.2720172107219696,
+        0.7251574993133545,
+        -0.03192061558365822
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 1,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightHandPinky2",
+      "parent": 52,
+      "driver": 7,
+      "pivot": [
+        -0.2738800048828125,
+        0.6948354840278625,
+        -0.03013147972524166
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 2,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightHandPinky3",
+      "parent": 53,
+      "driver": 7,
+      "pivot": [
+        -0.27391594648361206,
+        0.6716012954711914,
+        -0.028820233419537544
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 3,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightHandPinky4",
+      "parent": 54,
+      "driver": 7,
+      "pivot": [
+        1.1620192527770996,
+        1.3473432064056396,
+        -0.13777221739292145
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftUpLeg",
+      "parent": 1,
+      "driver": 14,
+      "pivot": [
+        0.0949999988079071,
+        0.9200000166893005,
+        -3.6670826375484467e-09
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftLeg",
+      "parent": 56,
+      "driver": 15,
+      "pivot": [
+        0.10000000149011612,
+        0.5049999952316284,
+        0.015000002458691597
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftFoot",
+      "parent": 57,
+      "driver": 16,
+      "pivot": [
+        0.10000000149011612,
+        0.12298239022493362,
+        0.02499999850988388
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftToeBase",
+      "parent": 58,
+      "driver": 16,
+      "pivot": [
+        0.10020596534013748,
+        0.027900461107492447,
+        0.15792813897132874
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "LeftToe_End",
+      "parent": 59,
+      "driver": 16,
+      "pivot": [
+        -0.010543256998062134,
+        0.011180215515196323,
+        0.05186735838651657
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightUpLeg",
+      "parent": 1,
+      "driver": 11,
+      "pivot": [
+        -0.0949999988079071,
+        0.9200000166893005,
+        3.4924596548080444e-10
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightLeg",
+      "parent": 61,
+      "driver": 12,
+      "pivot": [
+        -0.10000000149011612,
+        0.5049999952316284,
+        0.015000001527369022
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightFoot",
+      "parent": 62,
+      "driver": 13,
+      "pivot": [
+        -0.10000000149011612,
+        0.12298272550106049,
+        0.02500000223517418
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightToeBase",
+      "parent": 63,
+      "driver": 13,
+      "pivot": [
+        -0.10020623356103897,
+        0.02789783664047718,
+        0.1524600088596344
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    },
+    {
+      "name": "RightToe_End",
+      "parent": 64,
+      "driver": 13,
+      "pivot": [
+        0.04282286390662193,
+        0.011180000379681587,
+        0.05215822160243988
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "finger": 0,
+      "thumb": false,
+      "trigger": false
+    }
+  ]
+}
